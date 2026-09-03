@@ -1,5 +1,9 @@
 [![Devart MCP Server for Salesforce](https://github.com/devart-ai-connectivity/.github/blob/main/assets/cover-banner-mcp-server-for-salesforce.webp?raw=true)](https://www.devart.com/mcp/)
 
+### Version 1.1.0
+
+**[What's new](https://github.com/devart-ai-connectivity/devart-mcp-server-salesforce/releases/latest)** · [Changelog](CHANGELOG.md)
+
 # Devart MCP Server for Salesforce
 
 Devart MCP Server for Salesforce enables AI clients to interact with your data through a secure server running in your environment. It turns a regular AI chat into a practical way to work with real-world business data — and it is faster than conventional export or manual querying.
@@ -102,7 +106,7 @@ Add the following configuration to the `mcpserver.json` file:
   "Connections": [
     {
       "Name": "my_salesforce",
-      "ConnectionString": "Server=localhost;User Id=salesforce;Password=your_password;Database=your_database;",
+      "ConnectionString": "Authentication Type=AccessRefreshTokenInteractive;License Key=your_license_key;",
       "ProtocolType": "stdio"
     }
   ]
@@ -134,7 +138,7 @@ Add the following configuration to the `mcpserver.json` file:
   "Connections": [
     {
       "Name": "my_salesforce",
-      "ConnectionString": "Driver={Devart ODBC Driver for Salesforce};Server=localhost;User ID=salesforc;Password=your_password;Database=your_database;",
+      "ConnectionString": "Driver={Devart ODBC Driver for Salesforce};Server=localhost;User ID=salesforce;Password=your_password;Database=your_database;",
       "ProtocolType": "stdio"
     }
   ]

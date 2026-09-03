@@ -1,4 +1,4 @@
-// --------------------------------------------------------------------------
+﻿// --------------------------------------------------------------------------
 // <copyright file="AdoNetSalesforceConnectionBuilder.cs" company="Devart">
 //
 // Copyright (c) Devart. ALL RIGHTS RESERVED
